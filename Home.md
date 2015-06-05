@@ -23,6 +23,19 @@ In an attempt to try and keep everyone on the same page, I've come up with a few
 * Concept
  * These are the things we're trying to explain in this project. Loosely defined, a Concept is something that HaxeFlixel 'does', such as 'collision', 'particles', 'sound', etc. Concepts will be broken up into smaller Proofs.
 
+* Proof
+ * A Proof is something that shows off a small element of a Concept. Concepts are broken down into Proofs. For example, the Concept 'Collision' might have several proofs, including '1 to 1 Collision', '1 to Many Collision', 'Many to Many Collision', etc. Proofs should try to be clear, simple, and concise, dealing with only as much as it needs to demonstrate the element it's covering.
+
+* Description
+ * Each Proof will have a Description, which will be friendly, helpful text which describes the Proof and it's relation to the Concept (and possibly other Proofs).
+
+* Sample
+ * Each Proof will contain a Sample, this will be one or more small snippets of code that demonstrate the Proof. The sample will be formatted and colored to be easy to read. Ideally, we should find a way to have parts of the code in the Sample link to the API. An example of a Sample might be, in the Proof for '1 to 1 Collision':
+    FlxG.collide(sprOne, sprTwo);
+The Sample should NEVER contain any extraneous or superfluous logic.
+
+* Demonstration
+ * Each Proof will contain a 
 
 
 # Commandments

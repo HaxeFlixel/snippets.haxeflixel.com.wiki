@@ -57,6 +57,8 @@ Every Demonstration needs to adhere to the (not yet) defined style guide, and, a
 
 I am going to be working on this project as much as I can, and hope to start making some serious headway soon. If you would like to help, let me know, I'll take all the help I can get.
 
+I'm easy to reach: [tims-world.com], [seifertim@gmail.com](mailto:seifertim@gmail.com), and I'm on the [HaxeFlixel Slack](https://haxeflixel.slack.com/).
+
 Keep in mind that, for the time being, this is not yet in any way an 'official' HaxeFlixel project, and should not be shared for new people to start learning from. It should remain for people who want to watch and/or actively help develop it - at least for now.
 
 # To-Do

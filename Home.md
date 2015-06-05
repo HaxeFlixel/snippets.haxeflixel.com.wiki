@@ -21,7 +21,7 @@ The current state of the HaxeFlixel website, while functional, is sort of a mess
 In an attempt to try and keep everyone on the same page, I've come up with a few terms. We may want to come back and discuss changing these later.
 
 * Concept
-** These are the things we're trying to explain in this project. Loosely defined, a Concept is something that HaxeFlixel 'does', such as 'collision', 'particles', 'sound', etc. Concepts will be broken up into smaller Proofs.
+ * These are the things we're trying to explain in this project. Loosely defined, a Concept is something that HaxeFlixel 'does', such as 'collision', 'particles', 'sound', etc. Concepts will be broken up into smaller Proofs.
 
 
 

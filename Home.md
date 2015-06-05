@@ -21,23 +21,31 @@ The current state of the HaxeFlixel website, while functional, is sort of a mess
 In an attempt to try and keep everyone on the same page, I've come up with a few terms. We may want to come back and discuss changing these later.
 
 * Concept
- * These are the things we're trying to explain in this project. Loosely defined, a Concept is something that HaxeFlixel 'does', such as 'collision', 'particles', 'sound', etc. Concepts will be broken up into smaller Proofs.
+ * These are the things we're trying to explain in this project. Loosely defined, a Concept is something that HaxeFlixel 'does', such as 'collision', 'particles', 'sound', etc. Concepts will be broken up into smaller Concepts, and Proofs.
 
 * Proof
  * A Proof is something that shows off a small element of a Concept. Concepts are broken down into Proofs. For example, the Concept 'Collision' might have several proofs, including '1 to 1 Collision', '1 to Many Collision', 'Many to Many Collision', etc. Proofs should try to be clear, simple, and concise, dealing with only as much as it needs to demonstrate the element it's covering.
 
-* Description
- * Each Proof will have a Description, which will be friendly, helpful text which describes the Proof and it's relation to the Concept (and possibly other Proofs).
+* Synopsis
+ * Each Proof will have a Synopsis, which will be friendly, helpful text which describes the Proof and it's relation to the Concept (and possibly other Proofs).
 
 * Sample
  * Each Proof will contain a Sample, this will be one or more small snippets of code that demonstrate the Proof. The sample will be formatted and colored to be easy to read. Ideally, we should find a way to have parts of the code in the Sample link to the API. An example of a Sample might be, in the Proof for '1 to 1 Collision':
-    FlxG.collide(sprOne, sprTwo);
-The Sample should NEVER contain any extraneous or superfluous logic.
+
+    `FlxG.collide(sprOne, sprTwo);`
+
+    The Sample should NEVER contain any extraneous or superfluous logic.
 
 * Demonstration
- * Each Proof will contain a 
+ * Each Proof will contain a simple SWF that uses the Sample code to demonstrate the Proof in action. Demonstrations will need to adhere to a strict set of guidelines and styles in order to help build familiarity for the readers. Each Demonstration will contain ONLY what is needed to show the Proof in action, and no more.
 
+* Source
+ * Each Proof will contain the complete Source code for the Demonstration - we might want to just have a link to a GitHub repo or something?
 
-# Commandments
+* Tags
+ * Each Concept and Proof will be able to have Tags assigned to them to help readers search for and locate specific things. 
 
 # Design
+
+The Concepts and Proofs should be organized from simple to complex, so that someone starting at the top will gradually move through more and more complex Concepts and Proofs. They should build off of each other whenever feasible, allowing someone to watch the progression and evolution of a simple idea into much more complicated ones.
+

@@ -38,8 +38,6 @@ Example | Result | Links To
 `{% api flixel.FlxObject.overlaps() %}` | "FlxObject.overlaps()" | [->](http://api.haxeflixel.com/flixel/FlxObject.html#overlaps)
 `{% api flixel.FlxObject.ANY %}` | "FlxObject.ANY" | [->](http://api.haxeflixel.com/flixel/FlxObject.html#ANY)
 
-
-
 # Contributing Concepts, Proofs, and Demos
 
 If you would like to add your own content to the site, we have tried to make the process as easy as possible, but there are some guidelines that must be followed.
@@ -47,4 +45,25 @@ If you would like to add your own content to the site, we have tried to make the
 ## Concepts
 
 Concepts are high-level 'ideas' that can be broken down into a few, smaller proofs. Before adding a new Concept, ask yourself if it is appropriate. Concepts should never be too broad ("Game"), or too specific ("Camera Flash"). There should never be any duplicates. If in doubt, create an issue and discuss it, first.
+
+The Concept's page itself should give a brief synopsis of the Concept. [Example](https://raw.githubusercontent.com/SeiferTim/haxeflixel-mechanics/master/_concepts/movement.md)
+
+## Proofs
+
+Proofs are specific, detailed examples of one element of the Concept. Each proof must also contain the Front Matter variable, `concept`, which should match the parent Concept. You may also, optionally, include the `seealso` variable, if you wish, to add a list of links to other pages.
+
+```md
+---
+title: Title         # the Title of this Proof
+concept: Concept     # the Title of the parent Concept, for example "Movement"
+order: 1             # the position of this Proof
+tags: [tag1, tag2]   # which tags to group this Proof under
+complexity: 1        # the complexity of this Proof: 1 (Beginner), 2 (Medium), 3 (Advanced)
+seealso: [Concept/Proof, Concept2]
+---
+```
+
+Each Proof should start with a synopsis of what it is meant to be explaining, and then must have at least one block of simple, sample code, demonstrating the proof. It may have more, if necessary (but you should consider breaking it up into multiple Proofs). The sample code(s) should be very, very basic, only showing the absolute bare minimum to explain how the Proof works.
+
+Each Proof *must* have 1 (and only 1) Demo associated with it.
 

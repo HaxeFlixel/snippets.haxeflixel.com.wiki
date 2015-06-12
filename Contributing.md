@@ -69,3 +69,23 @@ Each Proof *must* have 1 (and only 1) Demo associated with it.
 
 ## Demos
 
+Demos should be given a name that matches the Concept + Proof, [slugified](https://en.wikipedia.org/wiki/Semantic_URL#Slug). For example: `movement-velocity`.
+
+They should be created and added to the 'demos' folder. You can easily do this by using [flixel-tools](https://github.com/HaxeFlixel/flixel-tools) with the command: `flixel tpl -n "demo-name"`
+
+The following guidelines should be followed for every Demo, unless the specific Demo demands something be changed to work.
+
+* 320x240
+* 1x zoom
+* Build in Release for Flash
+* No Splash Screen
+* Set `FLX_NO_MOUSE`, `FLX_NO_KEYBOARD`, `FLX_NO_TOUCH`, `FLX_NO_GAMEPAD` unless the demo requires input.
+* Set `FLX_NO_FOCUS_LOST_SCREEN`
+* Build with a transparent background (in the `Project.xml`, remove `background=` from the `<window>` tag, and use `bgColor = 0` in your FlxState(s))
+* We've found that setting `FlxG.camera.pixelPerfectRender = false` works nicely.
+
+Demos should utilize the assets prepared for this site. They can be found in `demos/demo-assets`. The simplest way to use them is to change your `Project.xml` to say `<assets path="../demo-assets" />`, and you may want to change your `AssetPaths.hx` file, as well.
+
+If your Demo needs an asset that does not yet exist, add it to the `demos/demo-assets` folder, but try to make it fit with the other assets.
+
+A template can be found [here](https://github.com/SeiferTim/haxeflixel-mechanics/tree/master/demos/demo-template) which adheres to all of these guidelines. 

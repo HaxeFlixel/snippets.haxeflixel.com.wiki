@@ -89,3 +89,13 @@ Demos should utilize the assets prepared for this site. They can be found in `de
 If your Demo needs an asset that does not yet exist, add it to the `demos/demo-assets` folder, but try to make it fit with the other assets.
 
 A template can be found [here](https://github.com/SeiferTim/haxeflixel-mechanics/tree/master/demos/demo-template) which adheres to all of these guidelines. 
+
+# Site Changes
+
+Feel free to Fork this repo and submit Pull Requests for changes to the overall site. If you want to build the site locally, you will need to install [Jekyll](http://jekyllrb.com/), but it should be pretty straightforward to do so.
+
+Once you've got everything installed and working, run `bundle exec jekyll serve` from the command line to build and serve a local, auto-updating version of the site that you can access at <http://localhost:4000>.
+
+My goal is to eventually automate a lot of the site deployment tasks to make it easy to build the site, and the demos and upload/update the changes on the server with one command (`bundle exec deploy`?). I'm not there quite yet.
+
+When making site changes, try to adhere to the theme of the site. It should be simple, clean, and uncluttered. Easy for someone to navigate and find what they are looking for.

@@ -19,15 +19,26 @@ complexity: 1       # 1 (Beginner), 2 (Medium), or 3 (Advanced) for how complex 
 ---
 ```
 * Although we strongly encourage using Markdown for your pages, you *can* use HTML if it is absolutely necessary.
+* To add a code block, use 3 backticks ('`').
+ * Example:
+
+<pre>
+    ```haxe
+    FlxG.collide(objectA, objectB, callback);
+    ```
+</pre>
+
 * You may use [Jekyll's Liquid Tags](http://jekyllrb.com/docs/templates/) in your pages.
 * When mentioning a HaxeFlixel API term, you should use the "api" tag, which will format the term and add a tooltip and link to the [HaxeFlixel API](http://api.haxeflixel.com/)
 
 Example | Result | Links To
 --------- | ------- | -------
-`{% api flixel.FlxObject %}` | "FlxObject" | http://api.haxeflixel.com/flixel/FlxObject.html
-`{% api flixel.FlxObject.velocity %}` | "velocity" | http://api.haxeflixel.com/flixel/FlxObject.html#velocity
-`{% api flixel.FlxObject.overlaps() %}` | "FlxObject.overlaps()" | http://api.haxeflixel.com/flixel/FlxObject.html#overlaps
-`{% api flixel.FlxObject.ANY %}` | "FlxObject.ANY" | http://api.haxeflixel.com/flixel/FlxObject.html#ANY
+`{% api flixel.FlxObject %}` | "FlxObject" | [->](http://api.haxeflixel.com/flixel/FlxObject.html)
+`{% api flixel.FlxObject.velocity %}` | "velocity" | [->](http://api.haxeflixel.com/flixel/FlxObject.html#velocity)
+`{% api flixel.FlxObject.overlaps() %}` | "FlxObject.overlaps()" | [->](http://api.haxeflixel.com/flixel/FlxObject.html#overlaps)
+`{% api flixel.FlxObject.ANY %}` | "FlxObject.ANY" | [->](http://api.haxeflixel.com/flixel/FlxObject.html#ANY)
+
+
 
 # Contributing Concepts, Proofs, and Demos
 

@@ -67,3 +67,5 @@ Each Proof should start with a synopsis of what it is meant to be explaining, an
 
 Each Proof *must* have 1 (and only 1) Demo associated with it.
 
+## Demos
+

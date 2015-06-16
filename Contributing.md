@@ -50,7 +50,7 @@ The Concept's page itself should give a brief synopsis of the Concept. [Example]
 
 ## Proofs
 
-Proofs are specific, detailed examples of one element of the Concept. Each proof must also contain the Front Matter variable, `concept`, which should match the parent Concept. You may also, optionally, include the `seealso` variable, if you wish, to add a list of links to other pages.
+Proofs are specific, detailed examples of one element of the Concept. Each proof must also contain the Front Matter variable, `concept`, which should match the parent Concept. You may also, optionally, include the `seealso` variable, if you wish, to add a list of links to other pages. The `sourcefiles` defaults to 'source/PlayState.hx' for every proof, if you want to include other source code files, add them here, with a space between each one.
 
 ```md
 ---
@@ -60,6 +60,7 @@ order: 1             # the position of this Proof
 tags: [tag1, tag2]   # which tags to group this Proof under
 complexity: 1        # the complexity of this Proof: 1 (Beginner), 2 (Medium), 3 (Advanced)
 seealso: [Concept/Proof, Concept2]
+sourcefiles: source/PlayState.hx source/OtherState.hx
 ---
 ```
 

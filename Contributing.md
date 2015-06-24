@@ -2,7 +2,7 @@ There are a couple of ways you can contribute to this project.
 
 # Suggestions
 
-If you just have a suggestion for a demo, or something that think should be changed or added, add a [New Issue](https://github.com/SeiferTim/haxeflixel-mechanics/issues) describing your suggestion, and we can discuss it and/or implement it, if it makes sense.
+If you just have a suggestion for a demo, or something that think should be changed or added, add a [New Issue](https://github.com/HaxeFlixel/haxeflixel-mechanics/issues) describing your suggestion, and we can discuss it and/or implement it, if it makes sense.
 
 # Basics
 
@@ -46,7 +46,7 @@ If you would like to add your own content to the site, we have tried to make the
 
 Concepts are high-level 'ideas' that can be broken down into a few, smaller proofs. Before adding a new Concept, ask yourself if it is appropriate. Concepts should never be too broad ("Game"), or too specific ("Camera Flash"). There should never be any duplicates. If in doubt, create an issue and discuss it, first.
 
-The Concept's page itself should give a brief synopsis of the Concept. [Example](https://raw.githubusercontent.com/SeiferTim/haxeflixel-mechanics/master/_concepts/movement.md)
+The Concept's page itself should give a brief synopsis of the Concept. [Example](https://raw.githubusercontent.com/HaxeFlixel/haxeflixel-mechanics/master/_concepts/movement.md)
 
 ## Proofs
 
@@ -89,7 +89,7 @@ Demos should utilize the assets prepared for this site. They can be found in `de
 
 If your Demo needs an asset that does not yet exist, add it to the `demos/demo-assets` folder, but try to make it fit with the other assets.
 
-A template can be found [here](https://github.com/SeiferTim/haxeflixel-mechanics/tree/master/demos/demo-template) which adheres to all of these guidelines. 
+A template can be found [here](https://github.com/HaxeFlixel/haxeflixel-mechanics/tree/master/demos/demo-template) which adheres to all of these guidelines. 
 
 # Site Changes
 

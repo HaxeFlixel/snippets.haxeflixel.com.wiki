@@ -4,6 +4,27 @@ There are a couple of ways you can contribute to this project.
 
 If you just have a suggestion for a demo, or something that think should be changed or added, add a [New Issue](https://github.com/HaxeFlixel/haxeflixel-mechanics/issues) describing your suggestion, and we can discuss it and/or implement it, if it makes sense.
 
+# Building the Site from the Source
+
+I have tried to make working with this site as simple as possible.
+
+## Requirements
+
+At the bare minimum, you need to have [Ruby 2.1 + Dev Kit](http://rubyinstaller.org/downloads/), and [Bundler](http://bundler.io/) installed to begin working with the repo.
+
+In order to build the demos, you will need to have [Haxe (3.2.0)](http://haxe.org/download/) installed.
+You will also need the lime, [openfl](http://www.openfl.org/) haxe libraries, as well as [flixel](https://github.com/HaxeFlixel/flixel), [flixel-addons](https://github.com/HaxeFlixel/flixel-addons), and [flixel-tools](https://github.com/HaxeFlixel/flixel-tools).
+
+## Building and Serving
+
+Run `bundle exec rake serve` to start serving the site locally. The script will build all of the demos, and then serve the site at http://localhost:4000. Any change you make while the site is being served will automatically update.
+
+If you change a demo's code, you need to rebuild that demo to get it's swf to update on your locally served site.
+
+Use `bundle exec rake html_proof` to validate the site's HTML (must be done after `serve` or `deploy`)
+
+Use `bundle exec rake deploy` to rebuild all of the demos, rebuild the site, and check the site's HTML.
+
 # Basics
 
 * Everything in the site should be sorted by complexity, whenever possible, with the simplest items at the top, and more complex items further down.
@@ -70,9 +91,11 @@ Each Proof *must* have 1 (and only 1) Demo associated with it.
 
 ## Demos
 
-Demos should be given a name that matches the Concept + Proof, [slugified](https://en.wikipedia.org/wiki/Semantic_URL#Slug). For example: `movement-velocity`.
+They should be created and added to the 'demos' folder, under a sub-folder named the same as the Concept, [slugified](https://en.wikipedia.org/wiki/Semantic_URL#Slug). You can easily do this by using [flixel-tools](https://github.com/HaxeFlixel/flixel-tools) with the command: `flixel tpl -n "demo-name"`
 
-They should be created and added to the 'demos' folder. You can easily do this by using [flixel-tools](https://github.com/HaxeFlixel/flixel-tools) with the command: `flixel tpl -n "demo-name"`
+Demos should be given a name that matches the Proof's name, [slugified](https://en.wikipedia.org/wiki/Semantic_URL#Slug).
+
+The demo for Movement/Angular Velocity would be something like: 'demos/movement/angular-velocity/angular-velocity.hxproj', as an example.
 
 The following guidelines should be followed for every Demo, unless the specific Demo demands something be changed to work.
 
@@ -85,7 +108,7 @@ The following guidelines should be followed for every Demo, unless the specific 
 * Build with a transparent background (in the `Project.xml`, remove `background=` from the `<window>` tag, and use `bgColor = 0` in your FlxState(s))
 * We've found that setting `FlxG.camera.pixelPerfectRender = false` works nicely.
 
-Demos should utilize the assets prepared for this site. They can be found in `demos/demo-assets`. The simplest way to use them is to change your `Project.xml` to say `<assets path="../demo-assets" />`, and you may want to change your `AssetPaths.hx` file, as well.
+Demos should utilize the assets prepared for this site. They can be found in `demos/demo-assets`. The simplest way to use them is to change your `Project.xml` to say `<assets path="../../demo-assets" />`, and you may want to change your `AssetPaths.hx` file, as well.
 
 If your Demo needs an asset that does not yet exist, add it to the `demos/demo-assets` folder, but try to make it fit with the other assets.
 

@@ -4,6 +4,8 @@ Welcome to the haxeflixel-mechanics wiki!
 
 This repo is the development environment for **HaxeFlixel-Mechanics**, a website tool to demonstrate, explain, and show off individual concepts of the [HaxeFlixel](http://haxeflixel.com/) library.
 
+The site is currently being hosted at http://hfmechanics.nfshots.com/ 
+
 # Goals
 
 The goals for this project are pretty simple - create a bunch of simple demos and examples with accompanying source code and links to help users of HaxeFlixel learn and understand the mechanics of the library.

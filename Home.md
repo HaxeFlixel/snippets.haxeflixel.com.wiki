@@ -6,7 +6,7 @@ This repo is the development environment for **HaxeFlixel-Mechanics**, a website
 
 The site is currently being hosted at <http://hfmechanics.nfshots.com/>
 
-If you want to jump in and start contributing, here's what you need to know: <https://github.com/HaxeFlixel/haxeflixel-mechanics/wiki/Contributing>
+If you want to jump in and start contributing, here's what you need to know: [[Contributing]]
 
 # Goals
 

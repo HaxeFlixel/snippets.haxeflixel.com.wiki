@@ -17,7 +17,7 @@ You will also need the lime, [openfl](http://www.openfl.org/) haxe libraries, as
 
 ## Building and Serving
 
-Run `bundle exec rake serve` to start serving the site locally. The script will build all of the demos, and then serve the site at http://localhost:4000. Any change you make while the site is being served will automatically update.
+Run `bundle exec rake serve` to start serving the site locally. The script will build all of the demos, and then serve the site at <http://localhost:4000>. Any change you make while the site is being served will automatically update.
 
 If you change a demo's code, you need to rebuild that demo to get it's swf to update on your locally served site.
 

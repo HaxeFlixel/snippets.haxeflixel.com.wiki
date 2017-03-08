@@ -12,7 +12,7 @@ I have tried to make working with this site as simple as possible.
 
 At the bare minimum, you need to have [Ruby 2.1 + Dev Kit](http://rubyinstaller.org/downloads/), and [Bundler](http://bundler.io/) installed to begin working with the repo.
 
-In order to build the demos, you will need to have [Haxe (3.2.0)](http://haxe.org/download/) installed.
+In order to build the demos, you will need to have [Haxe (3.4.0)](http://haxe.org/download/) installed.
 You will also need the lime, [openfl](http://www.openfl.org/) haxe libraries, as well as [flixel](https://github.com/HaxeFlixel/flixel), [flixel-addons](https://github.com/HaxeFlixel/flixel-addons), and [flixel-tools](https://github.com/HaxeFlixel/flixel-tools).
 
 ## Building and Serving

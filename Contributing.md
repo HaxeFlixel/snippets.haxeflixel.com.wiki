@@ -10,9 +10,9 @@ I have tried to make working with this site as simple as possible.
 
 ## Requirements
 
-At the bare minimum, you need to have [Ruby 2.1 + Dev Kit](http://rubyinstaller.org/downloads/), and [Bundler](http://bundler.io/) installed to begin working with the repo.
+At the bare minimum, you need to have [Ruby 2.7 + Dev Kit](http://rubyinstaller.org/downloads/), and [Bundler](http://bundler.io/) installed to begin working with the repo.
 
-In order to build the demos, you will need to have [Haxe (3.4.0)](http://haxe.org/download/) installed.
+In order to build the demos, you will need to have [Haxe](http://haxe.org/download/) installed.
 You will also need the lime, [openfl](http://www.openfl.org/) haxe libraries, as well as [flixel](https://github.com/HaxeFlixel/flixel), [flixel-addons](https://github.com/HaxeFlixel/flixel-addons), and [flixel-tools](https://github.com/HaxeFlixel/flixel-tools).
 
 ## Building and Serving
@@ -119,7 +119,5 @@ A template can be found [here](https://github.com/HaxeFlixel/haxeflixel-mechanic
 Feel free to Fork this repo and submit Pull Requests for changes to the overall site. If you want to build the site locally, you will need to install [Jekyll](http://jekyllrb.com/), but it should be pretty straightforward to do so.
 
 Once you've got everything installed and working, run `bundle exec jekyll serve` from the command line to build and serve a local, auto-updating version of the site that you can access at <http://localhost:4000>.
-
-My goal is to eventually automate a lot of the site deployment tasks to make it easy to build the site, and the demos and upload/update the changes on the server with one command (`bundle exec deploy`?). I'm not there quite yet.
 
 When making site changes, try to adhere to the theme of the site. It should be simple, clean, and uncluttered. Easy for someone to navigate and find what they are looking for.

@@ -53,20 +53,3 @@ The Concepts and Proofs should be organized from simple to complex, so that some
 Each Proof and Demonstration should be as simple and verbose as possible. Exactly enough to explain and demonstrate the Proof, and no more. We don't want to fall into the problem of 'flixel-demos' where when trying to explain collision we also have emitters, and tilemaps, and sounds, etc.
 
 Every Demonstration needs to adhere to the (not yet) defined style guide, and, again, should be as simple as possible to convey the message. The style guide will define which colors, images, styles, fonts, sounds, and sizing, etc to use for Demonstrations, and should only be 'broken' when necessary to properly explain a Proof.
-
-# Contribution
-
-I am going to be working on this project as much as I can, and hope to start making some serious headway soon. If you would like to help, let me know, I'll take all the help I can get.
-
-I'm easy to reach: [tims-world.com](http://tims-world.com), [seifertim@gmail.com](mailto:seifertim@gmail.com), and I'm on the [Haxe Discord](https://discordapp.com/invite/rqEBAgF).
-
-Keep in mind that, for the time being, this is not yet in any way an 'official' HaxeFlixel project, and should not be shared for new people to start learning from. It should remain for people who want to watch and/or actively help develop it - at least for now.
-
-# To-Do
-
-* Finish this To-Do list
-* Finalize some of the key concepts of the project
-* Start building the structure of the website
- * What should we use to build it? Jekyll? Bootstrap? Straight HTML? Something else?
- * Ideally, we make the site easy to maintain and edit.
-* Define the style guide for the site and the Demonstrations

@@ -1,16 +1,13 @@
-Welcome to the haxeflixel-mechanics wiki!
+Welcome to the snippets.haxeflixel.com wiki!
 
 # About
 
-This repo is the development environment for **HaxeFlixel-Mechanics**, a website tool to demonstrate, explain, and show off individual concepts of the [HaxeFlixel](http://haxeflixel.com/) library.
-
-The site is currently being hosted at <http://hfmechanics.nfshost.com/>
-
+This repo is the development environment for **HaxeFlixel-Snippets**, a website tool to demonstrate, explain, and show off individual concepts of the [HaxeFlixel](http://haxeflixel.com/) library.
 If you want to jump in and start contributing, here's what you need to know: [[Contributing]]
 
 # Goals
 
-The goals for this project are pretty simple - create a bunch of simple demos and examples with accompanying source code and links to help users of HaxeFlixel learn and understand the mechanics of the library.
+The goals for this project are pretty simple - create a bunch of simple demos and examples with accompanying source code and links to help users of HaxeFlixel learn and understand the concepts of the library.
 
 ## Why not stick with the current demos, docs, tutorials, and API?
 
@@ -61,7 +58,7 @@ Every Demonstration needs to adhere to the (not yet) defined style guide, and, a
 
 I am going to be working on this project as much as I can, and hope to start making some serious headway soon. If you would like to help, let me know, I'll take all the help I can get.
 
-I'm easy to reach: [tims-world.com](http://tims-world.com), [seifertim@gmail.com](mailto:seifertim@gmail.com), and I'm on the [HaxeFlixel Slack](https://haxeflixel.slack.com/).
+I'm easy to reach: [tims-world.com](http://tims-world.com), [seifertim@gmail.com](mailto:seifertim@gmail.com), and I'm on the [Haxe Discord](https://discordapp.com/invite/rqEBAgF).
 
 Keep in mind that, for the time being, this is not yet in any way an 'official' HaxeFlixel project, and should not be shared for new people to start learning from. It should remain for people who want to watch and/or actively help develop it - at least for now.
 
